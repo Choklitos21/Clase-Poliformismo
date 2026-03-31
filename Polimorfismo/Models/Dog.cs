@@ -2,8 +2,5 @@
 
 public class Dog: Animal
 {
-    public override void HacerSonido()
-    {
-        Console.WriteLine("Guau");
-    }
+    // public override void hacer sonido
 }

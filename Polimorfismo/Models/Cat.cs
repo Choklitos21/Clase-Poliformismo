@@ -2,8 +2,5 @@
 
 public class Cat: Animal
 {
-    public override void HacerSonido()
-    {
-        Console.WriteLine("Miau");
-    }
+    // public override void hacer sonido
 }

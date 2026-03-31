@@ -2,8 +2,5 @@
 
 public class Animal
 {
-    public virtual void HacerSonido()
-    {
-        Console.WriteLine("Sonido genérico");
-    }
+    // public virtual void hacer sonido
 }
